@@ -132,6 +132,8 @@
    "{0} Std."
   ],
   "main": "Hauptnetz",
+  "over": "Dies ist das Testnetz. Mining lohnt sich hier nicht mehr: Diese Coins sind nichts wert. Wechsle ins Hauptnetz und erstelle dort eine Wallet oder öffne deine.",
+  "overgo": "Zum Hauptnetz",
   "notetest": "Münzen im Testnetz haben keinen Wert."
  }
 }

@@ -133,6 +133,8 @@
    "{0} h"
   ],
   "main": "Principal",
+  "over": "Esta es la red de prueba. Minar aquí ya no tiene sentido: estas monedas no valen nada. Pasa a la red principal y crea allí un monedero o abre el tuyo.",
+  "overgo": "Ir a la red principal",
   "notetest": "Las monedas de la red de prueba no tienen valor."
  }
 }

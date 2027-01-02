@@ -134,6 +134,8 @@
    "{0} godz."
   ],
   "main": "Główna",
+  "over": "To jest sieć testowa. Kopanie tutaj nie ma już sensu: te monety nie są nic warte. Przejdź do sieci głównej i utwórz tam portfel lub otwórz swój.",
+  "overgo": "Przejdź do sieci głównej",
   "notetest": "Monety z sieci testowej nie mają wartości."
  }
 }

@@ -133,6 +133,8 @@
    "{0} h"
   ],
   "main": "Principal",
+  "over": "Esta é a rede de teste. Minerar aqui não faz mais sentido: estas moedas não valem nada. Vá para a rede principal e crie uma carteira lá ou abra a sua.",
+  "overgo": "Ir para a rede principal",
   "notetest": "As moedas da rede de teste não têm valor."
  }
 }

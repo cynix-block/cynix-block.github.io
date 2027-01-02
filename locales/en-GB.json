@@ -132,6 +132,8 @@
    "{0} h"
   ],
   "main": "Main",
+  "over": "This is the test network. Mining here no longer makes sense: these coins are worth nothing. Switch to the main network and create a wallet there or open yours.",
+  "overgo": "Go to the main network",
   "notetest": "Test network coins have no value."
  }
 }

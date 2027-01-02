@@ -133,6 +133,8 @@
    "{0} h"
   ],
   "main": "Principal",
+  "over": "Ceci est le réseau de test. Miner ici n'a plus de sens : ces pièces ne valent rien. Passez au réseau principal et créez-y un portefeuille ou ouvrez le vôtre.",
+  "overgo": "Aller au réseau principal",
   "notetest": "Les pièces du réseau de test n’ont aucune valeur."
  }
 }
